@@ -21,6 +21,11 @@
 	// 	"exclude": ["**/temp/*.ts"],
 	// 	"description": "Insert test block"
 	// }
+  "int64": {
+    "prefix": ["in"],
+    "body": ["int64_t"],
+    "description": "int 64bit"
+  },
   "for loop: i": {
     "prefix": ["fori", "forn"],
     "body": ["for (int64_t i = 0; i < N; ++i) {", "\t", "}"],
